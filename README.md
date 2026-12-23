@@ -19,7 +19,7 @@
 [![Software License](https://img.shields.io/badge/license-GPL-brightgreen.svg?style=flat)](docs/license.txt)
 [![Coverage Status](https://img.shields.io/scrutinizer/coverage/g/XOOPS/XoopsCore.svg?style=flat)](https://scrutinizer-ci.com/g/XOOPS/XoopsCore/code-structure)
 [![Quality Score](https://img.shields.io/scrutinizer/g/XOOPS/XoopsCore.svg?style=flat)](https://scrutinizer-ci.com/g/XOOPS/XoopsCore)
-[![Latest Version](https://img.shields.io/github/v/release/XOOPS/XoopsCore26?include_prereleases&style=flat)](https://github.com/XOOPS/XoopsCore26/releases)
+[![Last alpha of XOOPS 2.6](https://img.shields.io/github/v/release/XOOPS/XoopsCore26?include_prereleases&style=flat&label=last%20alpha%20of%202.6&color=lightgrey)](https://github.com/XOOPS/XoopsCore26/releases)
 
 ## Developer Installation
 
