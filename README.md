@@ -1,20 +1,29 @@
 
 ![alt XOOPS CMS](https://xoops.org/images/logoXoops4GithubRepository.png)
 
-# XOOPS Core
+# XOOPS Core 2.6 (archived)
+
+> **XOOPS 2.6.0 was an experiment and is no longer developed.**
+>
+> It never had a stable release and gets no updates or security fixes. Please do not use it for a website.
+>
+> XOOPS is developed in [XOOPS/xoops](https://github.com/XOOPS/xoops):
+>
+> - Download the current version: [releases](https://github.com/XOOPS/xoops/releases/latest)
+> - Report a problem: [issues](https://github.com/XOOPS/xoops/issues)
+> - Report a security problem: [security policy](https://github.com/XOOPS/xoops/blob/2.7.x/SECURITY.md)
+>
+> This repository is read-only and stays online for its history.
 
 [![Backers on Open Collective](https://opencollective.com/XoopsCore/backers/badge.svg)](#backers) [![Sponsors on Open Collective](https://opencollective.com/XoopsCore/sponsors/badge.svg)](#sponsors) [![CI](https://github.com/XOOPS/XoopsCore26/actions/workflows/ci.yml/badge.svg)](https://github.com/XOOPS/XoopsCore26/actions/workflows/ci.yml)
 [![Software License](https://img.shields.io/badge/license-GPL-brightgreen.svg?style=flat)](docs/license.txt)
 [![Coverage Status](https://img.shields.io/scrutinizer/coverage/g/XOOPS/XoopsCore.svg?style=flat)](https://scrutinizer-ci.com/g/XOOPS/XoopsCore/code-structure)
 [![Quality Score](https://img.shields.io/scrutinizer/g/XOOPS/XoopsCore.svg?style=flat)](https://scrutinizer-ci.com/g/XOOPS/XoopsCore)
-[![Latest Version](https://img.shields.io/github/v/release/XOOPS/XoopsCore26?include_prereleases&style=flat)](https://github.com/XOOPS/XoopsCore26/releases)
-
-> **Note:** This repository contains the core code of the XOOPS Core 2.6.x.
-It's under development currently. If you want to build a web site using XOOPS, visit the main [XOOPS Web Site](https://xoops.org) for more information.
+[![Last alpha of XOOPS 2.6](https://img.shields.io/github/v/release/XOOPS/XoopsCore26?include_prereleases&style=flat&label=last%20alpha%20of%202.6&color=lightgrey)](https://github.com/XOOPS/XoopsCore26/releases)
 
 ## Developer Installation
 
-Here is an outline of what you need to participate in XOOPS development:
+These steps are kept for reference. They describe how to set up XOOPS 2.6:
 
 You will need a development environment with at least PHP 8.4 and MySQL 5.6 or equivalent MariaDB.
 
@@ -47,8 +56,7 @@ Configure your web server to point to the `htdocs` directory as the webroot
 
 Open the webroot in your browser to complete the XOOPS install.
 
-When your changes are complete and tested, send us a Pull Request on GitHub
-and we will take a look.
+Pull requests for the current XOOPS versions are welcome in [XOOPS/xoops](https://github.com/XOOPS/xoops).
 
 You can see the full Installation in under 4:40 min in this video:
 
@@ -60,7 +68,7 @@ You can see the full Installation in under 4:40 min in this video:
 
 ## Contributing
 
-Thank you for considering contributing to the XOOPS Project. See [CONTRIBUTING](CONTRIBUTING.md) file.
+Thank you for considering contributing to the XOOPS Project. See [CONTRIBUTING](https://github.com/XOOPS/xoops/blob/2.7.x/CONTRIBUTING.md) file.
 
 [![Work in Progress](https://badge.waffle.io/xoops/xoopscore.svg?label=Work%20In%20Progress&title=Work%20In%20Progress)](http://waffle.io/xoops/xoopscore)
 
